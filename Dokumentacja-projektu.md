@@ -1,5 +1,3 @@
-Witaj w dokumentacji projektu!
-
 # ATOM - aplikacja do zarządzania magazynem slekpów interentowych
 
 Aplikacja pomagająca w zarządzaniu magazynem w małych i średnich sklepach internetowych. Program wyświetla listę produktów, które należy skompletować. Użytkownik wyświetlić zdjęcia produktów. Po znalezieniu produktu można go w odpowiedni sposób oznaczyć tak aby zniknął z listy. Aplikacja działa na najnowszych wersjach systemu Android. Projekt został stworzony w ramach zaliczenia przedmiotu Bogate Aplikacje.
