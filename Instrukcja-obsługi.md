@@ -26,16 +26,3 @@ W przypadku omyłkowego oznaczenia produktu, użytkownik może cofnąć daną zm
 # 2. Generowanie oraz wysyłanie raportu
 
 Po przyciśnięciu przycisku ![](http://wizard.uek.krakow.pl/~s181008/raport.png) program wygeneruje raport. Następnie zostanie uruchomiona aplikacja Gmail z wcześniej przygotowanym wygenerowanym raportem. Użytkownik może go odpowiednio zmodyfikować a następnie wysłać na wcześniej zdefiniowany adres mailowy.<BR>
-
-Przykładowy raport: <br>
-
-Znaleziono następujące produkty:
-MAR170261	ALL STAR BATMAN #10
-Produkty które nie zostały znalezione:
-MAR171106	STAR WARS SCREAMING CITADEL #1
-Produkty które się skończyły:
-MAR170931	SECRET WARRIORS #1
-MAR171018	AMAZING SPIDER-MAN #27
-Produkty uszkodzone:
-MAR170284	DETECTIVE COMICS #956
-Wygenerowano aplikacją ATOM
