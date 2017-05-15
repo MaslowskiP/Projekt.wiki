@@ -2,6 +2,8 @@
 
 Baza danych składa się tylko z jednej tabeli `COMICS`. Jej pola to: <br>`id` - nr produktu<br>`name` - nazwa produktu<br>`code` - kod produktu<br>`status` - status produktu.<BR><BR>
 
+![](http://wizard.uek.krakow.pl/~s181008/tabela.jpg)<BR>
+
 Produkt może przyjmować 4 statusy:<br>
 0 - produkt nie został znaleziony<BR>
 1 - produkt znaleziony<BR>
